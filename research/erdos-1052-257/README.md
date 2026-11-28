@@ -16,6 +16,8 @@ $$\boxed{\quad 2\le s,\qquad S\le s+(2^b-1)L.\quad}$$
 
 In particular, $S<a2^a$. Since $s\le S$, uniform boundedness of $S$ over admissible $n$ is equivalent to uniform boundedness of the seed sum $s(a)$ over the same family. Proving that last bound remains open here. The lower bound $s\ge2$ counts factors with multiplicity and allows both copies to come from one prime.
 
+A follow-up proves an $a$-independent bound on $s(a)$ for seed forests with a fixed bound on the number of constant-multiplier runs, leaves and branching vertices. It also gives examples explaining why the divisibility conditions on an individual root allow large contributions. [Prime-chain proof and examples](seed-chains.md)
+
 ## The two sets of primes
 
 The product formula for the sum of the unitary divisors gives
